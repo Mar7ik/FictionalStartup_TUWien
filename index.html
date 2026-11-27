@@ -11,10 +11,9 @@
             font-family: Arial, sans-serif;
             background: white;
             color: black;
-            line-height: 1.6;
+            line-height: 1.5;
             max-width: 800px;
             margin: auto;
-            padding: 20px;
         }
 
         header, section, footer {
@@ -24,6 +23,7 @@
 
         h1, h2 {
             color: darkblue;
+            font-size: 30px;
         }
 
         nav a {
@@ -55,6 +55,28 @@
             height: auto;
             display: block;
         }
+
+        .dark-mode {
+            background: black;
+            color: white;
+        }
+
+        .dark-mode h1, .dark-mode h2 {
+            color: lightblue;
+        }
+
+        .dark-mode nav a {
+            color: lightblue;
+        }
+
+        .dark-mode header, .dark-mode section, .dark-mode footer {
+            border-bottom: 3px solid gray;
+        }
+
+        .dark-mode button {
+            background: lightblue;
+            color: black;
+        }
     </style>
 </head>
 
@@ -79,6 +101,12 @@
 
     <!-- Product -->
     <main>
+
+        <section id="settings">
+            <button onclick="toggleDarkMode()">
+                Toggle dark/light Mode
+            </button>
+        </section>
 
         <section id="game">
             <h2>THE LIE</h2>
@@ -369,6 +397,13 @@
     <footer>
         <p>THE LIE | True-lie Interactive</p>
     </footer>
+
+    <!-- Dark/light mode -->
+    <script>
+        function toggleDarkMode() {
+        document.body.classList.toggle("dark-mode");
+        }
+    </script>
 
 </body>
 </html>
